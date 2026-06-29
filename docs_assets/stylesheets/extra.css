@@ -1,0 +1,52 @@
+:root {
+  --md-primary-fg-color: #0055b8;
+  --md-primary-fg-color--light: #0055b8cc;
+  --md-primary-fg-color--dark: #0055b8;
+  --md-accent-fg-color: #0055b8;
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: #333333;
+}
+
+[data-md-color-scheme="valorem"] {
+  --md-primary-fg-color: #0055b8;
+  --md-primary-fg-color--light: #0055b8cc;
+  --md-primary-fg-color--dark: #0055b8;
+  --md-accent-fg-color: #0055b8;
+  --md-typeset-a-color: #0055b8;
+}
+
+.md-header {
+  background-color: #1a1a2e;
+}
+
+.md-nav__link:hover,
+.md-nav__link--active {
+  color: #0055b8;
+}
+
+.md-typeset a { color: #0055b8; }
+.md-typeset a:hover { opacity: 0.8; }
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: #1a1a2e;
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #0055b8;
+  color: #ffffff;
+}
+
+.md-footer {
+  background-color: #1a1a2e;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 10px;
+}
+
+.md-typeset code { border-radius: 5px; }
+.md-search__input { border-radius: 10px; }

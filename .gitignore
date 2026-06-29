@@ -1,0 +1,8 @@
+# MkDocs build output
+_build/
+site/
+
+# Environment
+.env
+node_modules/
+__pycache__/
